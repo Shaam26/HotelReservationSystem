@@ -27,3 +27,18 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+
+# Maven build files
+target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Generated booking receipts
+BookingReceipt_*.txt
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
